@@ -1207,6 +1207,70 @@
         },
         { passive: false }
       );
+
+      // Touch Pan (1 finger) + Pinch-to-Zoom (2 fingers) + Double-Tap Zoom
+      let touchStartDist = 0;
+      let touchStartScale = 1;
+      let lastTapTime = 0;
+
+      viewport.addEventListener(
+        'touchstart',
+        (e) => {
+          if (e.touches.length === 1) {
+            const now = Date.now();
+            if (now - lastTapTime < 280) {
+              e.preventDefault();
+              lbState.scale = lbState.scale > 1.2 ? 1 : 2.1;
+              if (lbState.scale === 1) {
+                lbState.x = 0;
+                lbState.y = 0;
+              }
+              applyLightboxTransform();
+              lastTapTime = 0;
+              return;
+            }
+            lastTapTime = now;
+            lbState.isDragging = true;
+            lbState.startX = e.touches[0].clientX - lbState.x;
+            lbState.startY = e.touches[0].clientY - lbState.y;
+          } else if (e.touches.length === 2) {
+            e.preventDefault();
+            lbState.isDragging = false;
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            touchStartDist = Math.hypot(dx, dy);
+            touchStartScale = lbState.scale;
+          }
+        },
+        { passive: false }
+      );
+
+      viewport.addEventListener(
+        'touchmove',
+        (e) => {
+          if (e.touches.length === 1 && lbState.isDragging) {
+            e.preventDefault();
+            lbState.x = e.touches[0].clientX - lbState.startX;
+            lbState.y = e.touches[0].clientY - lbState.startY;
+            applyLightboxTransform();
+          } else if (e.touches.length === 2 && touchStartDist > 0) {
+            e.preventDefault();
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            const dist = Math.hypot(dx, dy);
+            lbState.scale = Math.max(0.4, Math.min(4, touchStartScale * (dist / touchStartDist)));
+            applyLightboxTransform();
+          }
+        },
+        { passive: false }
+      );
+
+      viewport.addEventListener('touchend', (e) => {
+        if (e.touches.length === 0) {
+          lbState.isDragging = false;
+          touchStartDist = 0;
+        }
+      });
     }
   }
 

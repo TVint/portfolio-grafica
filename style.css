@@ -2041,7 +2041,7 @@ img {
 }
 
 /* ==========================================================================
-   11. RESPONSIVE DESIGN (TABLET & MOBILE)
+   11. RESPONSIVE DESIGN (TABLET, SMARTPHONE, TOUCH & PRINT)
    ========================================================================== */
 @media (max-width: 1150px) {
   .hero-editorial-grid,
@@ -2084,11 +2084,32 @@ img {
   }
 
   .lightbox-body {
+    grid-template-columns: 1fr 270px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hud-btn {
+    padding: 6px 9px;
+    font-size: 9.5px;
+  }
+
+  .category-filter-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Tablet Portrait Lightbox: stack curatorial sidebar cleanly at bottom */
+  .lightbox-body {
     grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
   }
 
   .lightbox-sidebar {
-    display: none;
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    max-height: 26dvh;
+    padding: 14px 18px;
+    gap: 14px;
   }
 }
 
@@ -2102,16 +2123,230 @@ img {
   }
 
   .top-hud {
-    padding: 0 16px;
+    padding: env(safe-area-inset-top, 0px) 12px 0 12px;
+    height: calc(var(--hud-height) + env(safe-area-inset-top, 0px));
+    gap: 10px;
   }
 
   .hud-center {
     display: none;
   }
 
-  .category-filter-bar,
+  .hud-right {
+    flex: 1;
+    justify-content: flex-end;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+  }
+
+  .hud-right::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hud-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .hero-section {
+    padding-top: calc(var(--hud-height) + 28px + env(safe-area-inset-top, 0px));
+  }
+
+  .hero-display-title {
+    font-size: clamp(2.1rem, 10vw, 3.6rem);
+    word-break: break-word;
+  }
+
+  .telemetry-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-filter-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .project-specs-grid,
   .colophon-grid {
     grid-template-columns: 1fr;
+  }
+
+  .colophon-section {
+    padding-bottom: calc(48px + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Lightbox Mobile Optimization */
+  .lightbox-modal {
+    height: 100dvh;
+  }
+
+  .lightbox-topbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px;
+    gap: 8px;
+  }
+
+  .lightbox-controls {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .lb-ctrl-label {
+    display: none;
+  }
+
+  .lb-jump-group,
+  .lb-zoom-group {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+
+  .lb-btn {
+    min-height: 34px;
+    padding: 5px 9px;
+    white-space: nowrap;
+  }
+
+  .lightbox-canvas-stage {
+    padding: 16px 0;
+  }
+
+  .lightbox-canvas-stage img {
+    width: calc(100vw - 24px);
+    max-width: none;
+  }
+
+  .lightbox-hint-pill {
+    font-size: 9px;
+    padding: 5px 10px;
+    bottom: 10px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand-meta span,
+  #toggle-grid-overlay {
+    display: none;
+  }
+
+  .lightbox-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+    min-height: 46px;
+  }
+
+  .category-filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-hint-pill {
+    display: none;
+  }
+}
+
+/* Touch Devices: disable floating preview & keep mockups overflow-safe */
+@media (hover: none), (pointer: coarse) {
+  #index-floating-preview {
+    display: none !important;
+  }
+  .viewport-slice,
+  .poster-3d-card,
+  .cotton-business-card,
+  .dark-glass-browser,
+  .totem-kiosk-3d {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   12. PRINT / PDF EDITORIAL STYLESHEET (@media print)
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 12mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .top-hud,
+  .thumb-index-dock,
+  .swiss-grid-overlay,
+  .ambient-noise-overlay,
+  .custom-cursor,
+  #index-floating-preview,
+  .category-filter-bar,
+  .hero-cta-row,
+  .lightbox-modal,
+  .colophon-top .btn-primary {
+    display: none !important;
+  }
+
+  section,
+  .hero-section,
+  .index-section,
+  .project-section,
+  .colophon-section {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    padding: 14px 0 !important;
+    border-color: #CCCCCC !important;
+  }
+
+  .hero-display-title,
+  .section-title,
+  .colophon-title {
+    color: #111111 !important;
+  }
+
+  .index-row,
+  .bento-slice-card,
+  .project-section,
+  .colophon-col {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .poster-3d-card,
+  .cotton-business-card,
+  .dark-glass-browser,
+  .totem-kiosk-3d {
+    transform: none !important;
+    box-shadow: none !important;
   }
 }
