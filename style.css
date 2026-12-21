@@ -2111,6 +2111,177 @@ img {
     padding: 14px 18px;
     gap: 14px;
   }
+
+  /* Mobile-First Top Bar & Thumb-Zone Bottom Dock (<= 900px) */
+  :root {
+    --dock-width: 0px;
+    --hud-height: 52px;
+  }
+
+  .thumb-index-dock {
+    display: none;
+  }
+
+  .top-hud {
+    padding: env(safe-area-inset-top, 0px) 14px 0 14px;
+    height: calc(52px + env(safe-area-inset-top, 0px));
+  }
+
+  /* Move heavy nav buttons into the ergonomic bottom dock on mobile */
+  .hud-right button[data-scroll-to],
+  #toggle-grid-overlay {
+    display: none !important;
+  }
+
+  .mobile-grafica-dock {
+    display: grid;
+  }
+
+  .colophon-section {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE-FIRST BOTTOM DOCK & QUICK CATEGORY FILTER SHEET
+   ========================================================================== */
+.mobile-grafica-dock {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1200;
+  background: rgba(11, 11, 14, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 6px 8px calc(8px + env(safe-area-inset-bottom, 0px));
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  font-family: var(--font-mono);
+}
+
+.mg-dock-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 2px;
+  min-height: 44px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.65);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mg-dock-btn.is-active,
+.mg-dock-btn:active {
+  color: var(--active-accent, #E5FF00);
+  background: rgba(229, 255, 0, 0.12);
+}
+
+.mg-dock-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.mg-dock-label {
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+/* Quick Category Drawer Sheet */
+.mobile-cat-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 2500;
+  display: flex;
+  align-items: flex-end;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s;
+}
+
+.mobile-cat-sheet.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.mobile-cat-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.mobile-cat-drawer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: #111115;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px 16px 0 0;
+  padding: 16px 16px calc(22px + env(safe-area-inset-bottom, 0px));
+  color: #FFFFFF;
+  transform: translateY(20px);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-cat-sheet.is-open .mobile-cat-drawer {
+  transform: translateY(0);
+}
+
+.mobile-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--itten-acid, #E5FF00);
+}
+
+.mobile-cat-head button {
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #FFFFFF;
+}
+
+.mobile-cat-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  max-height: 55dvh;
+  overflow-y: auto;
+}
+
+.mobile-cat-item {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-cat-item.is-active {
+  background: var(--itten-acid, #E5FF00);
+  border-color: var(--itten-acid, #E5FF00);
+  color: #0D0D0D;
+  font-weight: 700;
 }
 
 @media (max-width: 768px) {
@@ -2305,6 +2476,8 @@ img {
   }
 
   .top-hud,
+  .mobile-grafica-dock,
+  .mobile-cat-sheet,
   .thumb-index-dock,
   .swiss-grid-overlay,
   .ambient-noise-overlay,

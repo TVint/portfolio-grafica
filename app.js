@@ -1328,6 +1328,52 @@
         gridBtn.classList.toggle('active');
       });
     }
+
+    // Mobile-First Bottom Dock & Quick Category Filter Sheet (<= 900px)
+    const catSheet = document.getElementById('mobile-cat-sheet');
+    const catList = document.getElementById('mobile-cat-list');
+    const mgFiltersBtn = document.getElementById('mg-filters-btn');
+    const catClose = document.getElementById('mobile-cat-close');
+    const catBackdrop = document.getElementById('mobile-cat-backdrop');
+
+    function closeMobileCatSheet() {
+      catSheet?.classList.remove('is-open');
+      catSheet?.setAttribute('aria-hidden', 'true');
+    }
+
+    function openMobileCatSheet() {
+      if (catList && typeof PORTFOLIO_CATEGORIES !== 'undefined') {
+        const activeFilter = document.querySelector('#hero-filter-bar .filter-tab.active')?.getAttribute('data-filter') || 'all';
+        catList.innerHTML = PORTFOLIO_CATEGORIES.map((c) => `
+          <button type="button" class="mobile-cat-item ${c.id === activeFilter ? 'is-active' : ''}" data-filter="${c.id}">
+            <span>${c.label || c.name || c.id}</span>
+            <span>${c.id === activeFilter ? '●' : '→'}</span>
+          </button>
+        `).join('');
+      }
+      catSheet?.classList.add('is-open');
+      catSheet?.setAttribute('aria-hidden', 'false');
+    }
+
+    mgFiltersBtn?.addEventListener('click', openMobileCatSheet);
+    catClose?.addEventListener('click', closeMobileCatSheet);
+    catBackdrop?.addEventListener('click', closeMobileCatSheet);
+    catList?.addEventListener('click', (e) => {
+      const btn = e.target.closest('.mobile-cat-item');
+      if (!btn) return;
+      closeMobileCatSheet();
+      const targetStream = document.getElementById('projects-stream');
+      if (targetStream) {
+        if (lenis) lenis.scrollTo(targetStream, { offset: -64, duration: 0.9 });
+        else targetStream.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+
+    document.querySelectorAll('[data-mg-nav]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-mg-nav]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      });
+    });
   }
 
   // =========================================================================
