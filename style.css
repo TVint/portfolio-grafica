@@ -2140,6 +2140,14 @@ img {
   .colophon-section {
     padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
   }
+
+  /* Native swipeable packaging / wine tracks on mobile & tablet */
+  .packaging-track {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
 }
 
 /* ==========================================================================
@@ -2347,7 +2355,52 @@ img {
   }
 
   .colophon-section {
-    padding-bottom: calc(48px + env(safe-area-inset-bottom, 0px));
+    padding: 44px 16px calc(96px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  /* True Mobile-First Section Rhythm & Uncollapsed Desktop Grids */
+  .index-section,
+  .project-section {
+    padding: 44px 16px 52px !important;
+  }
+
+  .bento-slices-grid {
+    gap: 14px;
+  }
+
+  .book-spread-3d {
+    grid-template-columns: 1fr;
+  }
+
+  .book-spread-3d::after {
+    display: none;
+  }
+
+  .brand-surgical-row,
+  .digital-showcase-grid {
+    gap: 18px;
+  }
+
+  .cotton-card-stage,
+  .brand-spec-card {
+    padding: 18px 16px;
+  }
+
+  .live-type-specimen {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .index-row {
+    grid-template-columns: 52px 1fr auto;
+    gap: 10px;
+    padding: 12px 10px;
+  }
+
+  .index-row .col-seq {
+    display: none;
   }
 
   /* Lightbox Mobile Optimization */
