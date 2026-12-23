@@ -6,16 +6,11 @@
 (function () {
   'use strict';
 
-  const categories = window.PORTFOLIO_CATEGORIES || [];
+  let categories = window.PORTFOLIO_CATEGORIES || [];
   let projects = window.PORTFOLIO_DATA || [];
   try {
-    const previewOverride = localStorage.getItem('NV_CMS_PREVIEW_DATA');
-    if (previewOverride) {
-      const parsed = JSON.parse(previewOverride);
-      if (Array.isArray(parsed) && parsed.length) {
-        projects = parsed;
-      }
-    }
+    // Purge stale localStorage preview cache that could mask deleted/updated projects
+    localStorage.removeItem('NV_CMS_PREVIEW_DATA');
   } catch (_) {}
 
   let lenis = null;
@@ -1379,7 +1374,35 @@
   // =========================================================================
   // BOOTSTRAP APPLICAZIONE
   // =========================================================================
-  document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener('DOMContentLoaded', async () => {
+    // Always load fresh projects-db.json over HTTP / GitHub Pages (falls back to projects-data.js on file://)
+    if (location.protocol.startsWith('http')) {
+      try {
+        const res = await fetch('./projects-db.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          const db = await res.json();
+          if (Array.isArray(db.categories) && db.categories.length) {
+            categories = db.categories;
+            window.PORTFOLIO_CATEGORIES = categories;
+          }
+          if (Array.isArray(db.projects) && db.projects.length) {
+            projects = db.projects;
+            window.PORTFOLIO_DATA = projects;
+          }
+        }
+      } catch (_) {}
+    }
+
+    const total = projects.length;
+    const hudCnt = document.getElementById('hud-index-count');
+    const heroCta = document.getElementById('hero-index-cta');
+    const activeCnt = document.getElementById('active-filter-count');
+    const colCnt = document.getElementById('colophon-total-count');
+    if (hudCnt) hudCnt.textContent = `INDICE [${total}]`;
+    if (heroCta) heroCta.textContent = `ESPLORA L’INDICE RAGIONATO (${total})`;
+    if (activeCnt) activeCnt.textContent = `MOSTRANDO ${total} / ${total} PROGETTI`;
+    if (colCnt) colCnt.textContent = `ARCHIVIO MONOGRAFICO INTEGRALE // ${total} PROGETTI`;
+
     renderCategoryNavs();
     renderIndexTable();
     renderProjectsStream();

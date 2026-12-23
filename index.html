@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@600;700;800&family=Unbounded:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=20261221b">
+  <link rel="stylesheet" href="style.css?v=20261223">
 </head>
 <body class="loading">
 
@@ -106,7 +106,7 @@
 
     <nav class="hud-right" aria-label="Navigazione principale">
       <button class="hud-btn" data-scroll-to="#curatorial-index">
-        <span>INDICE [25]</span>
+        <span id="hud-index-count">INDICE [24]</span>
       </button>
       <button class="hud-btn" data-scroll-to="#projects-stream">
         <span>ESPOSIZIONE</span>
@@ -187,7 +187,7 @@
             </p>
             <div class="hero-cta-row">
               <button class="btn-primary" data-scroll-to="#curatorial-index">
-                <span>ESPLORA L’INDICE RAGIONATO (25)</span>
+                <span id="hero-index-cta">ESPLORA L’INDICE RAGIONATO (24)</span>
                 <span class="btn-arrow">↓</span>
               </button>
               <button class="btn-secondary" data-scroll-to="#projects-stream">
@@ -260,7 +260,7 @@
             <h2 class="section-title">INDICE GENERALE &amp; MATRICE CROMATICA DI ITTEN</h2>
           </div>
           <div class="index-controls">
-            <span class="index-count-badge" id="active-filter-count">MOSTRANDO 25 / 25 PROGETTI</span>
+            <span class="index-count-badge" id="active-filter-count">MOSTRANDO 24 / 24 PROGETTI</span>
           </div>
         </div>
 
@@ -336,7 +336,7 @@
 
         <div class="colophon-bottom">
           <span>© NICOLA VIANELLO — TUTTI I DIRITTI RISERVATI</span>
-          <span>ARCHIVIO MONOGRAFICO INTEGRALE // 25 PROGETTI</span>
+          <span id="colophon-total-count">ARCHIVIO MONOGRAFICO INTEGRALE // 24 PROGETTI</span>
         </div>
       </div>
     </footer>
@@ -470,7 +470,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
 
-  <script src="projects-data.js"></script>
-  <script src="app.js?v=20261221b"></script>
+  <script src="projects-data.js?v=20261223"></script>
+  <script src="app.js?v=20261223"></script>
 </body>
 </html>

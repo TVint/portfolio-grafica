@@ -3,7 +3,7 @@
     {
       "id": "all",
       "code": "00",
-      "shortLabel": "ALL // 25",
+      "shortLabel": "ALL // 24",
       "fullLabel": "00 // ARCHIVIO INTEGRALE (A + B)",
       "description": "Sequenza curatoriale completa ad alternanza ritmica (alta densità visiva ↔ respiro minimale)",
       "accent": "#E5FF00"
@@ -2175,5 +2175,6 @@
         }
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-23T10:45:15.924366"
 }
