@@ -108,7 +108,7 @@
           "scale": 1.02,
           "aspect": "3 / 4.2",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // TAVOLA ANATOMICA INTEGRALE — SEZIONE CEREBRALE E MUSCOLARE"
         },
         {
@@ -195,10 +195,10 @@
         {
           "src": "Portfolio B-05.jpg",
           "pos": "50% 34%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 11",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // DARK WEB UI — HERO & MOVIMENTO ROTORE"
         },
         {
@@ -288,7 +288,7 @@
           "scale": 1.04,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // SPREAD .24 DATABENDING — CORRUZIONE RAW DEL CODICE IMMAGINE"
         },
         {
@@ -375,10 +375,10 @@
         {
           "src": "Portfolio B-08.jpg",
           "pos": "50% 50%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "1 / 1.15",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MASTER LOGOMARK — SINTESI VETTORIALE PURA"
         },
         {
@@ -459,7 +459,7 @@
           "scale": 1.02,
           "aspect": "4 / 5",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // CUVÉE NERA OPACA & COFANETTO MONOLITICO"
         },
         {
@@ -556,10 +556,10 @@
         {
           "src": "Portfolio A-06.jpg",
           "pos": "50% 13%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "3 / 4.3",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MANIFESTO UFFICIALE BLM 99 — GALLERIA DI PIAZZA SAN MARCO"
         },
         {
@@ -646,16 +646,16 @@
         {
           "src": "Portfolio B-02.jpg",
           "pos": "50% 31%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 11",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // DESKTOP UI — WATER SPORT CENTER & LISTINO SCUOLA SURF"
         },
         {
           "src": "Portfolio B-02.jpg",
           "pos": "50% 56%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 11",
           "role": "spread",
           "speed": 1.12,
@@ -739,7 +739,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // ALLESTIMENTO ARCHITETTONICO MONUMENTALE & ONDE LUMINOSE"
         },
         {
@@ -829,7 +829,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // AMBIENTAZIONE LIVING — PATTERN GEOMETRICO TERRE CALDE"
         },
         {
@@ -919,7 +919,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MACRO SERIE ASTRONOMICA: MERCURIO, VENERE, MARTE, GIOVE, SATURNO"
         },
         {
@@ -1015,10 +1015,10 @@
         {
           "src": "Portfolio B-06.jpg",
           "pos": "50% 44%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 11",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // INFOGRAFICA TECNICA INTERATTIVA & BUSSOLA SOLARE IN 3 STEP"
         },
         {
@@ -1108,7 +1108,7 @@
           "scale": 1.02,
           "aspect": "3 / 4.2",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MANIFESTO INFOGRAFICO INTEGRALE \"酒 SAKE\""
         },
         {
@@ -1189,7 +1189,7 @@
           "scale": 1.02,
           "aspect": "3 / 4.2",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MANIFESTO CONCERTO \"STING E POLICE IN ACUSTICO\""
         },
         {
@@ -1267,10 +1267,10 @@
         {
           "src": "Portfolio B-10.jpg",
           "pos": "50% 18%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // WEB HERO \"EXPAND YOUR VIEW\" & CITAZIONE DI OSCAR NIEMEYER"
         },
         {
@@ -1285,7 +1285,7 @@
         {
           "src": "Portfolio B-10.jpg",
           "pos": "50% 45%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 11",
           "role": "spread",
           "speed": 0.94,
@@ -1294,7 +1294,7 @@
         {
           "src": "Portfolio B-10.jpg",
           "pos": "50% 86%",
-          "scale": 1.0,
+          "scale": 1,
           "aspect": "16 / 10",
           "role": "detail",
           "speed": 1.06,
@@ -1360,7 +1360,7 @@
           "scale": 1.04,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // DOPPIA PAGINA SOMMARIO & APERTURA \"SENEGAL\""
         },
         {
@@ -1450,7 +1450,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // TRITTICO PACKAGING PASTA: CACAO, CARRUBA E BARBABIETOLA"
         },
         {
@@ -1540,7 +1540,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // LOGOTIPO CALLIGRAFICO NAUTICO SU PROFILO TECNICO DELLO SCAFO"
         },
         {
@@ -1630,7 +1630,7 @@
           "scale": 1.02,
           "aspect": "3 / 4.2",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // COMPOSIZIONE PRINCIPALE CON SOLIDI PLATONICI E NASTRO GRADIENTE"
         },
         {
@@ -1711,7 +1711,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // CRONOGRAFO NERO-ORO & STATUA DI PEGASO NEI GIARDINI DI BOBOLI"
         },
         {
@@ -1801,7 +1801,7 @@
           "scale": 1.02,
           "aspect": "3 / 4",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // VERSIONE I — SIMMETRIA BOTANICA & ILLUSTRAZIONE VETTORIALE"
         },
         {
@@ -1825,99 +1825,9 @@
       ]
     },
     {
-      "id": "storia-e-caratteri",
-      "code": "A-13",
-      "sequenceNum": "21",
-      "title": "LA STORIA E I CARATTERI",
-      "subtitle": "Classificazione di Aldo Novarese & Evoluzione Storica della Tipografia",
-      "category": "editorial",
-      "categoryLabel": "02 // EDITORIAL, ZINE & GLITCH ART",
-      "year": "2016 // TYPOGRAPHIC BOOK",
-      "client": "Monografia Tipografica — Venezia",
-      "density": "minimal",
-      "mockupType": "editorial-spread",
-      "specialInteraction": "book-spread",
-      "fonts": {
-        "display": "'Cormorant Garamond', serif",
-        "body": "'Inter', sans-serif",
-        "mono": "'IBM Plex Mono', monospace",
-        "pairingName": "Cormorant Garamond + IBM Plex Mono"
-      },
-      "itten": {
-        "bg": "#141416",
-        "bgAlt": "#EAE7E1",
-        "text": "#F0EDE6",
-        "primary": "#D8D4CC",
-        "secondary": "#4A6B82",
-        "accent": "#D8D4CC",
-        "primaryName": "Lead Type Silver & Paper",
-        "secondaryName": "Gutenberg Ink Black",
-        "contrastType": "Contrasto Chiaro-Scuro Puro (Inchiostro Tipografico ↔ Carta Avorio)",
-        "note": "Il rigore monocromatico dell’inchiostro nero su carta avorio celebra l’anatomia delle grazie, delle aste e dell’occhio medio dal XV al XX secolo."
-      },
-      "specs": [
-        {
-          "label": "METODO",
-          "value": "Classificazione di Aldo Novarese"
-        },
-        {
-          "label": "EPOCE",
-          "value": "XV Gutenberg, XVI Garamond, XVIII Bodoni"
-        },
-        {
-          "label": "MODERNO",
-          "value": "XIX Sec. Rockwell, XX Sec. Helvetica"
-        },
-        {
-          "label": "CONCEPT",
-          "value": "Glifi Abitati dalle Scoperte Storiche"
-        }
-      ],
-      "curatorialCopy": "Opuscolo monografico dedicato alla storia della tipografia secondo la classificazione di Aldo Novarese. Ogni secolo è raccontato attraverso un carattere archetipico — dal Fraktur di Gutenberg al Garamond, dal Bodoni all’Helvetica — i cui glifi giganti si intrecciano con le grandi invenzioni scientifiche del proprio tempo.",
-      "primaryImage": "Portfolio A-13.jpg",
-      "slices": [
-        {
-          "src": "Portfolio A-13.jpg",
-          "pos": "50% 52%",
-          "scale": 1.02,
-          "aspect": "16 / 10",
-          "role": "hero",
-          "speed": 1.0,
-          "label": "01 // SPREAD XX SECOLO — HELVETICA (MAX MIEDINGER) & ERA SPAZIALE"
-        },
-        {
-          "src": "Portfolio A-13.jpg",
-          "pos": "50% 3%",
-          "scale": 1.02,
-          "aspect": "16 / 8",
-          "role": "detail",
-          "speed": 1.12,
-          "label": "02 // TABELLA TASSONOMICA DI ALDO NOVARESE & ANATOMIA DEL CARATTERE"
-        },
-        {
-          "src": "Portfolio A-13.jpg",
-          "pos": "50% 36%",
-          "scale": 1.02,
-          "aspect": "16 / 10",
-          "role": "spread",
-          "speed": 0.94,
-          "label": "03 // TAVOLE SINOTTICHE: GARAMOND, ROCKWELL, BASKERVILLE E HELVETICA"
-        },
-        {
-          "src": "Portfolio A-13.jpg",
-          "pos": "50% 86%",
-          "scale": 1.02,
-          "aspect": "16 / 10",
-          "role": "detail",
-          "speed": 1.08,
-          "label": "04 // ESEMPLARE STAMPATO: XV SEC. GUTENBERG FRAKTUR & BODONI"
-        }
-      ]
-    },
-    {
       "id": "cilium-maris-caneva",
       "code": "B-03",
-      "sequenceNum": "22",
+      "sequenceNum": "21",
       "title": "CILIUM MARIS & FESTA IN CANEVA",
       "subtitle": "Prosecco Storico e Campagna Evento tra i Filari — Ceggia (VE)",
       "category": "packaging",
@@ -1972,7 +1882,7 @@
           "scale": 1.02,
           "aspect": "4 / 3.6",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // MARCHIO \"CILIUM MARIS\" PROSECCO CON VELIERO CALCOGRAFICO"
         },
         {
@@ -1998,7 +1908,7 @@
     {
       "id": "london-guide-map",
       "code": "A-14",
-      "sequenceNum": "23",
+      "sequenceNum": "22",
       "title": "GUIDE TO LONDON — THE OLD SMOKE",
       "subtitle": "Mappa Infografica Pieghevole, Tube System & Data Visualization",
       "category": "poster",
@@ -2053,7 +1963,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // COPERTINA \"THE OLD SMOKE\", METEO ANNUALE & MAPPA INTEGRALE TUBE"
         },
         {
@@ -2088,7 +1998,7 @@
     {
       "id": "onirica-surrealism",
       "code": "A-15",
-      "sequenceNum": "24",
+      "sequenceNum": "23",
       "title": "ONIRICA — SURREALIST R&D",
       "subtitle": "Dallo Sketchbook Analogico alla Fotomanipolazione Surrealista",
       "category": "editorial",
@@ -2143,7 +2053,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // COMPOSITING NOTTURNO: UFO SULLO SKYLINE E NEBULOSA STELLARE"
         },
         {
@@ -2178,7 +2088,7 @@
     {
       "id": "spring-festival-jesolo",
       "code": "A-10",
-      "sequenceNum": "25",
+      "sequenceNum": "24",
       "title": "SPRING FESTIVAL JESOLO",
       "subtitle": "Festa di Primavera Jesolo Paese — Campagna Coordinata & Erbario Visivo",
       "category": "poster",
@@ -2233,7 +2143,7 @@
           "scale": 1.02,
           "aspect": "16 / 10",
           "role": "hero",
-          "speed": 1.0,
+          "speed": 1,
           "label": "01 // KEY VISUAL PRINCIPALE CON CORNICE D’ERBARIO FOTOGRAFICO"
         },
         {
